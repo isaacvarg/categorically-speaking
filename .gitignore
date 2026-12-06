@@ -1,0 +1,13 @@
+# TabletopCreator generated files (rebuilt by the app)
+tcp-project/backups/
+tcp-project/output/
+tcp-project/temp/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.vscode/
+.idea/

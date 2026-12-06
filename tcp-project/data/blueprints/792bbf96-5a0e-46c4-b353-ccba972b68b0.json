@@ -1,0 +1,80 @@
+{
+  "json_version": 5,
+  "blueprints":
+  [
+    {
+      "name": "Categories",
+      "type": "card",
+      "layout_size_mm": "68, 45",
+      "bleeding_size_mm": "0",
+      "main_panel_name": "",
+      "hint_order_index": 1,
+      "front_groups":
+      [
+        {
+          "name": "default_front",
+          "panels":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "layout_position": "3.041153, 3.446144",
+                "layout_size": "61.69872, 38.35354",
+                "panel_type": "text",
+                "value": "category_data",
+                "color": "#3C3627FF",
+                "text_autosize": "True",
+                "text_font": "Nunito",
+                "text_outline_size": "10"
+              }
+            },
+            {
+              "name": "card_bg",
+              "data":
+              {
+                "layout_size": "68, 45",
+                "panel_type": "image",
+                "color": "#FFFFFFFF",
+                "value": "border-sets.png"
+              }
+            }
+          ]
+        }
+      ],
+      "back_groups":
+      [
+        {
+          "name": "default_back",
+          "panels":
+          [
+            {
+              "name": "panel_003",
+              "data":
+              {
+                "layout_position": "2.836653, 3.282261",
+                "layout_size": "62.32671, 38.6813",
+                "panel_type": "text",
+                "value": "Categories",
+                "color": "#3C3627FF",
+                "text_outline_size": "10",
+                "text_autosize": "True",
+                "text_font": "Nunito SemiBold"
+              }
+            },
+            {
+              "name": "panel_002",
+              "data":
+              {
+                "layout_size": "68, 45",
+                "panel_type": "image",
+                "color": "#FFFFFFFF",
+                "value": "border-sets.png"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

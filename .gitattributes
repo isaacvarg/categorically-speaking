@@ -1,0 +1,14 @@
+* text=auto
+
+# Binary assets
+*.pdf binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.zip binary
+*.tcp binary
+*.designcraft binary
+
+# Keep Tabletop Creator data byte-for-byte (it writes CRLF)
+tcp-project/data/** -text
+data/*.csv -text

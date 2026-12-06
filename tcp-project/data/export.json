@@ -1,0 +1,21 @@
+{
+  "json_version": 5,
+  "export_settings":
+  [
+    {
+      "export_pdf": "True",
+      "export_pdf_page_size": "279, 216",
+      "export_pdf_page_margin": "0",
+      "export_pdf_item_spacing": "0",
+      "export_pdf_new_file_per_side": "False",
+      "export_pdf_cut_lines_separation": "0",
+      "export_pdf_cut_lines_thickness": "0.4",
+      "export_pdf_cut_lines_border": "False",
+      "export_pdf_cut_lines_length": "3.1",
+      "export_pdf_cut_lines_color": "#1BF032FF",
+      "export_sides": "both",
+      "export_pdf_new_file_per_item": "False",
+      "export_pdf_intercalate_pages": "True"
+    }
+  ]
+}

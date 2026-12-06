@@ -1,0 +1,406 @@
+{
+  "json_version": 5,
+  "sets":
+  [
+    {
+      "name": "alphabet_english",
+      "blueprint_name": "Letters",
+      "hint_order_index": 1,
+      "zoom": 0,
+      "collapsed": false,
+      "items":
+      [
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "A"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "B"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "C"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "D"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "E"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "F"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "G"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "H"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "I"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "J"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "K"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "L"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "M"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "N"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "O"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "P"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "Q"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "R"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "S"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "T"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "U"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "V"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "W"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "X"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "Y"
+              }
+            }
+          ]
+        },
+        {
+          "amount": 1,
+          "creation_date_unix": 1794761487,
+          "last_modification_date_unix": 1794761487,
+          "details":
+          [
+            {
+              "name": "panel_001",
+              "data":
+              {
+                "value": "Z"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
